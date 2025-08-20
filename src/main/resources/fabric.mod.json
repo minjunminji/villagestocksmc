@@ -1,0 +1,40 @@
+{
+	"schemaVersion": 1,
+	"id": "villagestocks",
+	"version": "${version}",
+	"name": "VillageStocks",
+	"description": "This is my very first Minecraft mod that allows you to invest in villages and help them grow for your financial gain!",
+	"authors": [
+		"Me!"
+	],
+	"contact": {
+		"homepage": "https://fabricmc.net/",
+		"sources": "https://github.com/FabricMC/fabric-example-mod"
+	},
+	"license": "MIT",
+	"icon": "assets/villagestocks/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"net.minjunminji.villagestocks.VillageStocks"
+		],
+        "client": [
+            "net.minjunminji.villagestocks.VillageStocksClient"
+        ],
+		"fabric-datagen": [
+			"net.minjunminji.villagestocks.VillageStocksDataGenerator"
+		]
+	},
+	"mixins": [
+		"villagestocks.mixins.json"
+	],
+	"depends": {
+		"fabricloader": ">=0.17.2",
+		"minecraft": "~1.20.1",
+		"java": ">=21",
+		"fabric-api": "*"
+	},
+	"suggests": {
+		"another-mod": "*"
+	}
+}
